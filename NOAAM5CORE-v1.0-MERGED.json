@@ -1,0 +1,12 @@
+{
+  "name": "NOAA GOES Satellite Viewer",
+  "version": "1.0",
+  "description": "Live NOAA GOES satellite weather imagery on your M5Stack Core. Connects to WiFi via a captive portal setup on first boot. Displays GOES-East/West CONUS, Eastern US, Gulf of Mexico, Caribbean, and Alaska views. Auto-refreshes every 5 minutes. UTC clock displayed. Use BtnC to cycle camera views. Hold BtnA on boot to change WiFi or camera settings.",
+  "author": "CoreyMillia",
+  "category": "Weather/Utility",
+  "file": "NOAAM5CORE-v1.0-MERGED.bin",
+  "bootloader": "0x1000",
+  "partition": "0x8000",
+  "app": "0x10000",
+  "chip": "esp32"
+}
